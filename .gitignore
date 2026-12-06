@@ -1,9 +1,9 @@
 .venv
-
-data
-
-logs
-
 venv
-
+data
+logs
 mlruns
+reports/
+__pycache__/
+*.pyc
+.pytest_cache/
