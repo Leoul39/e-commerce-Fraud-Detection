@@ -1,12 +1,11 @@
-pandas>=2.0,<3.0
-numpy>=1.26,<2.0
-scikit-learn>=1.4,<2.0
-xgboost>=2.0,<3.0
-mlflow>=2.10,<3.0
-matplotlib>=3.8,<4.0
-seaborn>=0.13,<1.0
-joblib>=1.3,<2.0
-streamlit>=1.32,<2.0
-# geopandas is an optional dependency used only by geographical_plot() in utils.py.
-# It has heavy native dependencies (GDAL/GEOS). Install separately if needed:
-#   pip install geopandas
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+xgboost>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.3
+streamlit>=1.32
+# Optional local-only dependencies (not needed for Streamlit Cloud):
+#   pip install mlflow      # experiment tracking in scripts/model.py
+#   pip install geopandas   # geographical_plot() in scripts/utils.py
